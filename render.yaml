@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nabard-peer
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PROXIED
+        value: "1"
